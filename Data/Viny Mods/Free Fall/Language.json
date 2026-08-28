@@ -1,0 +1,9 @@
+{
+  "menu": {
+    "section": "Free Fall",
+    "settings": "Settings",
+    "enabled": "Enable Free Fall",
+    "fall_time": "Fall time before ragdoll (seconds)",
+    "fall_time_help": "Only continuous downward movement after JumpFall counts toward this time."
+  }
+}
